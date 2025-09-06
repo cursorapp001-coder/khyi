@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KHYI Law Firm</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --khyi-primary: #0ea5e9; /* sky-500 */
+        --khyi-secondary: #10b981; /* emerald-500 */
+        --khyi-accent: #f59e0b; /* amber-500 */
+        --background-body: #020617; /* slate-950 */
+        --background-card: #0f172a; /* slate-900 */
+        --border-color: #1e293b; /* slate-800 */
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      ::selection {
+        background-color: var(--khyi-primary);
+        color: var(--background-body);
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: 'var(--khyi-primary)',
+              secondary: 'var(--khyi-secondary)',
+              accent: 'var(--khyi-accent)',
+              background: {
+                body: 'var(--background-body)',
+                card: 'var(--background-card)',
+              },
+              border: {
+                color: 'var(--border-color)',
+              }
+            },
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+              serif: ['"Inter"', 'serif'],
+            },
+            borderRadius: {
+              '2xl': '1rem', // 16px
+              '3xl': '1.25rem', // 20px
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "react": "https://esm.sh/react@^19.1.1",
+    "lucide-react": "https://esm.sh/lucide-react@^0.541.0",
+    "@google/genai": "https://esm.sh/@google/genai?bundle"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-background-body text-gray-300 font-serif antialiased">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
